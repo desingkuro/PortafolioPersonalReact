@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andreslicona.netlify.app/sitemap.xml
