@@ -25,7 +25,7 @@ export default function ProjectCard({ project, featured = false, onImageLoad }: 
                 border border-white/10 bg-neutral-900
                 shadow-[0_18px_50px_-20px_rgba(0,0,0,0.9)]
                 transition-colors duration-300 hover:border-white/25
-                ${featured ? "aspect-[16/9] sm:aspect-[21/9]" : "aspect-[16/10]"}
+                ${featured ? "aspect-[16/10] sm:aspect-[16/9]" : "aspect-[16/10]"}
             `}
         >
             {!imageLoaded && (
