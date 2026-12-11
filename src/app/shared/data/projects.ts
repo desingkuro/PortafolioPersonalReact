@@ -34,7 +34,6 @@ export const projects: ProjectsInterface[] = [
     title: "Atrévete — Verdad o Reto",
     tecnologies: ["React Native", "Expo SDK 58", "TypeScript", "Zustand", "MMKV", "Reanimated", "Gesture Handler", "FlashList", "AdMob", "EAS Update"],
     img: [atreveteCover, atreveteLobby, atreveteReto, atreveteVerdad, atreveteSorteo],
-    git: "https://github.com/desingkuro/partydare",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.kuroprogram.atrevete",
     link: [
       { name: "Google Play", url: "https://play.google.com/store/apps/details?id=com.kuroprogram.atrevete" },
@@ -48,7 +47,6 @@ export const projects: ProjectsInterface[] = [
     title: "Konta — Finanzas gamificadas",
     tecnologies: ["React Native", "Expo SDK 55", "TypeScript", "SQLite", "MMKV", "Reanimated", "Clean Architecture", "Vitest", "AdMob", "EAS Update"],
     img: [kontaCover, kontaHome, kontaMisiones, kontaTienda, kontaStats],
-    git: "https://github.com/desingkuro/Konta",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.yeiler2209.Konta",
     link: [
       { name: "Google Play", url: "https://play.google.com/store/apps/details?id=com.yeiler2209.Konta" },
