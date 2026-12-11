@@ -1,6 +1,6 @@
 import { useContext } from "react"
 import { contextoPrincipal } from "../../shared/providers/context/context"
-import { Link, useParams } from "react-router"
+import { Link, Navigate, useParams } from "react-router"
 import { BiArrowBack } from "react-icons/bi"
 import { FaGooglePlay } from "react-icons/fa"
 import { motion } from "motion/react"
@@ -12,6 +12,7 @@ export default function DetailProject() {
     const { id } = useParams()
     const { projects } = useContext(contextoPrincipal)
     const project = projects.find((project) => project.id === Number(id))
+    if (!project) return <Navigate to="/not-found" replace />
     const projectTitle = project?.title || "Proyecto no encontrado"
     const projectDescription = project?.description?.slice(0, 160) || "Detalle del proyecto de Andrés Licona."
     const isExperience = project?.category === "experience"
@@ -36,7 +37,7 @@ export default function DetailProject() {
                     animate={{ opacity: 1 }}
                     transition={{ layout: { duration: 0.5, ease: "easeInOut" }, opacity: { duration: 0.5, ease: "easeInOut" } }}
                 >
-                    <ProjectCarousel project={project!} />
+                    <ProjectCarousel project={project} />
                 </motion.header>
 
                 <main className="w-full flex flex-col justify-center !pt-4 !pb-16">
