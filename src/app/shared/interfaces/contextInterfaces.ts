@@ -14,6 +14,8 @@ export interface ProjectsInterface {
     tecnologies: string[];
     img: string[];
     git?: string;
+    /** URL de Google Play; activa el badge y el botón destacado. */
+    playStoreUrl?: string;
     link?: { name: string, url: string }[] | null;
     description: string;
     category: ProjectCategory;

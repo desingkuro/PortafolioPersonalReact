@@ -5,14 +5,15 @@ const JSON_LD = {
     "@type": "Person",
     name: "Andrés Licona Machado",
     url: "https://andreslicona.netlify.app",
-    jobTitle: "Full Stack Developer",
+    jobTitle: "Full-Stack Developer (Web & Mobile)",
+    alternateName: "KuroDev",
     sameAs: [
         "https://www.linkedin.com/in/andres-licona-machado/",
         "https://github.com/desingkuro",
     ],
     knowsAbout: [
         "React", "Angular", "TypeScript", "Node.js", "PostgreSQL",
-        "Python", "NestJS", "React Native",
+        "Python", "NestJS", "React Native", "Expo", "SQLite", "Zustand",
     ],
 };
 

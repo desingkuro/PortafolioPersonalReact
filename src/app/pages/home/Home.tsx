@@ -75,7 +75,22 @@ export default function Home() {
           </div>
         </section>
 
+        <p className="max-w-xl text-center text-sm sm:text-base text-white/60 !px-4 !mb-4">
+          Web &amp; Mobile · React, Angular, React Native/Expo y NestJS.
+          Apps publicadas en Google Play: Atrévete y Konta.
+        </p>
+
         <section className="h-[30%] w-full flex flex-wrap items-center justify-center !gap-3 !px-4">
+          <motion.div
+            whileHover={{ scale: 1.05, y: -3 }}
+            whileTap={{ scale: 0.97 }}
+            transition={{ type: "spring", stiffness: 260, damping: 18 }}
+          >
+            <Btn type="home" route="/projects">
+              Ver proyectos
+            </Btn>
+          </motion.div>
+
           <motion.div
             whileHover={{ scale: 1.05, y: -3 }}
             whileTap={{ scale: 0.97 }}
