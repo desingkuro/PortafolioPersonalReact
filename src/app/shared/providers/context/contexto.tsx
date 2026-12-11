@@ -34,6 +34,8 @@ import {
   TbArrowsExchange,
   TbBoxMultiple,
   TbBrandReactNative,
+  TbDatabase,
+  TbDeviceMobileCode,
   TbTopologyStar3,
 } from "react-icons/tb";
 import tesla from "../../../../assets/img/projects/Tesla/tesla.png"
@@ -53,6 +55,16 @@ import ml3 from "../../../../assets/img/projects/ML/image3.png"
 import memoryImg from "../../../../assets/img/projects/MemoryGame/img.png"
 import memoryImg2 from "../../../../assets/img/projects/MemoryGame/img2.png"
 import memoryImg3 from "../../../../assets/img/projects/MemoryGame/img3.png"
+import atreveteCover from "../../../../assets/img/projects/Atrevete/cover.webp"
+import atreveteLobby from "../../../../assets/img/projects/Atrevete/lobby.webp"
+import atreveteReto from "../../../../assets/img/projects/Atrevete/reto.webp"
+import atreveteVerdad from "../../../../assets/img/projects/Atrevete/verdad.webp"
+import atreveteSorteo from "../../../../assets/img/projects/Atrevete/sorteo.webp"
+import kontaCover from "../../../../assets/img/projects/Konta/cover.webp"
+import kontaHome from "../../../../assets/img/projects/Konta/home.webp"
+import kontaMisiones from "../../../../assets/img/projects/Konta/misiones.webp"
+import kontaTienda from "../../../../assets/img/projects/Konta/tienda.webp"
+import kontaStats from "../../../../assets/img/projects/Konta/stats.webp"
 import auraMain from "../../../../assets/img/projects/Aura/aura-main.webp"
 
 import {
@@ -78,6 +90,34 @@ export function ContextoProveedor({ children }: ContextoProveedorProps) {
   const colorSkills = "#ff5555";
 
   const projects: ProjectsInterface[] = [
+    {
+      id: 8,
+      title: "Atrévete — Verdad o Reto",
+      tecnologies: ["React Native", "Expo SDK 58", "TypeScript", "Zustand", "MMKV", "Reanimated", "Gesture Handler", "FlashList", "AdMob", "EAS Update"],
+      img: [atreveteCover, atreveteLobby, atreveteReto, atreveteVerdad, atreveteSorteo],
+      git: "https://github.com/desingkuro/partydare",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.kuroprogram.atrevete",
+      link: [
+        { name: "Google Play", url: "https://play.google.com/store/apps/details?id=com.kuroprogram.atrevete" },
+      ],
+      description:
+        "Juego de fiesta Verdad o Reto publicado en Google Play, con estética arcade nocturno. Incluye mazos Clásico, Picante y Extremo, turnos rotativos con dado animado, cartas con flip 3D y swipe para resolver, háptica y un editor para crear tus propias cartas. Estado con Zustand persistido en MMKV, animaciones en el hilo de UI con Reanimated 4, listas virtualizadas con FlashList, un design system propio basado en tokens y actualizaciones OTA con EAS Update.",
+      category: "project",
+    },
+    {
+      id: 9,
+      title: "Konta — Finanzas gamificadas",
+      tecnologies: ["React Native", "Expo SDK 55", "TypeScript", "SQLite", "MMKV", "Reanimated", "Clean Architecture", "Vitest", "AdMob", "EAS Update"],
+      img: [kontaCover, kontaHome, kontaMisiones, kontaTienda, kontaStats],
+      git: "https://github.com/desingkuro/Konta",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.yeiler2209.Konta",
+      link: [
+        { name: "Google Play", url: "https://play.google.com/store/apps/details?id=com.yeiler2209.Konta" },
+      ],
+      description:
+        "App Android de finanzas personales que convierte el registro de gastos e ingresos en un RPG: niveles y XP, logros, misiones semanales, cofres, racha con congelador, boss semanal de gasto y tienda de skins. Es offline-first (SQLite en modo WAL + MMKV), con arquitectura por capas Domain/Data/Presentation, inyección de dependencias manual, tests con Vitest y actualizaciones OTA. Las capturas son recreaciones fieles de la interfaz.",
+      category: "project",
+    },
     {
       id: 1,
       title: "App PUC — Plan Único de Cuentas",
@@ -373,17 +413,33 @@ export function ContextoProveedor({ children }: ContextoProveedorProps) {
       nombre: "React Native",
       color: colorSkills,
       category: "mobile",
-      description: "Apps móviles multiplataforma publicadas en Google Play.",
+      description: "Apps móviles publicadas en Google Play: Atrévete, Konta y App PUC.",
       featured: true,
-      projectIds: [1],
+      projectIds: [1, 8, 9],
     },
     {
       item: <SiExpo size={logosSobremiSize} color={colorSkills} />,
       nombre: "Expo",
       color: colorSkills,
       category: "mobile",
-      description: "Desarrollo y despliegue ágil de apps React Native.",
-      projectIds: [1],
+      description: "Expo Router, EAS Build y actualizaciones OTA con EAS Update.",
+      projectIds: [1, 8, 9],
+    },
+    {
+      item: <TbDatabase size={logosSobremiSize} color={colorSkills} />,
+      nombre: "SQLite / MMKV",
+      color: colorSkills,
+      category: "database",
+      description: "Persistencia local offline-first en apps móviles.",
+      projectIds: [8, 9],
+    },
+    {
+      item: <TbDeviceMobileCode size={logosSobremiSize} color={colorSkills} />,
+      nombre: "Zustand & Reanimated",
+      color: colorSkills,
+      category: "mobile",
+      description: "Estado global ligero y animaciones fluidas en el hilo de UI.",
+      projectIds: [8, 9],
     },
     {
       item: <SiKotlin size={logosSobremiSize} color={colorSkills} />,
@@ -468,7 +524,8 @@ export function ContextoProveedor({ children }: ContextoProveedorProps) {
       nombre: "Arquitectura modular",
       color: colorSkills,
       category: "architecture",
-      description: "Código mantenible y separado por responsabilidades.",
+      description: "Clean Architecture por capas Domain/Data/Presentation.",
+      projectIds: [9],
     },
     {
       item: <SiGit size={logosSobremiSize} color={colorSkills} />,
