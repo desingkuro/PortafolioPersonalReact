@@ -81,7 +81,7 @@ export default function Projects() {
         <div className="w-full flex flex-col !px-3 sm:!px-6 !pb-20">
             <SEOHelmet
                 title="Proyectos y experiencia"
-                description="Experiencia laboral y proyectos de Andrés Licona: ServiConnect, App PUC, FotoMulta, Tickets, Tesla, Machine Learning, Memory Game y Aura SDDM Manager."
+                description="Experiencia laboral y proyectos de Andrés Licona: apps publicadas en Google Play (Atrévete, Konta, App PUC), ServiConnect, FotoMulta, Tickets, Machine Learning y más."
             />
 
             <header className="w-full flex flex-col items-center justify-center gap-2 !pt-4 !pb-8 text-center">
@@ -144,7 +144,7 @@ export default function Projects() {
                     id="proyectos-title"
                     eyebrow="Selección personal"
                     title="Proyectos"
-                    description="Aplicaciones móviles, web, machine learning y herramientas de escritorio construidas de principio a fin."
+                    description="Apps móviles publicadas en Google Play, web, machine learning y herramientas de escritorio construidas de principio a fin."
                     count={personalProjects.length}
                 />
                 <ProjectGrid items={personalProjects} featureFirst />

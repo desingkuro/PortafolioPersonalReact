@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { motion } from "motion/react"
 import { Link } from "react-router"
+import { FaGooglePlay } from "react-icons/fa"
 import type { ProjectsInterface } from "../interfaces/contextInterfaces"
 
 export interface ProjectCardProps {
@@ -10,7 +11,7 @@ export interface ProjectCardProps {
 }
 
 export default function ProjectCard({ project, featured = false, onImageLoad }: ProjectCardProps) {
-    const { id, title, img, tecnologies, category, experience } = project
+    const { id, title, img, tecnologies, category, experience, playStoreUrl } = project
     const [imageLoaded, setImageLoaded] = useState(false)
     const visibleTech = tecnologies.slice(0, 3)
     const extraTech = tecnologies.length - visibleTech.length
@@ -65,6 +66,13 @@ export default function ProjectCard({ project, featured = false, onImageLoad }: 
                 {category === "experience" ? experience?.company ?? "Experiencia" : "Proyecto personal"}
             </span>
 
+            {playStoreUrl && (
+                <span className="absolute right-4 top-4 z-10 inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-black/60 px-3 py-1 text-[0.68rem] font-bold uppercase tracking-[0.16em] text-emerald-300 backdrop-blur-md">
+                    <FaGooglePlay aria-hidden="true" className="h-3 w-3" />
+                    Google Play
+                </span>
+            )}
+
             <Link
                 to={`/projects/${id}`}
                 aria-label={`Ver detalles de ${title}`}
@@ -89,7 +97,7 @@ export default function ProjectCard({ project, featured = false, onImageLoad }: 
                         </span>
                     </div>
 
-                    <ul className="!mt-3 flex flex-wrap gap-1.5 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100">
+                    <ul className="!mt-3 flex flex-wrap gap-1.5 transition-opacity duration-300 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:opacity-100 [@media(hover:hover)]:group-focus-within:opacity-100">
                         {visibleTech.map((tech) => (
                             <li
                                 key={tech}
